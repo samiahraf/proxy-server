@@ -1,0 +1,69 @@
+# WEB sources by acquisition method
+# Categories: plain-text feed | JSON API | HTML table site | github aggregator (not covered elsewhere)
+
+# == PLAIN-TEXT FEEDS (no parsing needed, ip:port lines) ==
+lines|http|https://www.proxy-list.download/api/v1/get?type=http
+lines|http|https://www.proxy-list.download/api/v1/get?type=https
+lines|socks4|https://www.proxy-list.download/api/v1/get?type=socks4
+lines|socks5|https://www.proxy-list.download/api/v1/get?type=socks5
+lines|http|https://spys.me/proxy.txt
+lines|socks5|https://spys.me/socks.txt
+lines|socks5|https://raw.githubusercontent.com/hookzof/socks5_list/master/proxy.txt
+lines|http|https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt
+lines|socks5|https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt
+lines|auto|https://raw.githubusercontent.com/zevtyardt/proxy-list/main/all.txt
+lines|http|https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/http.txt
+# lines|http|https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/https.txt  # 404
+lines|socks4|https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/socks5.txt
+lines|http|https://raw.githubusercontent.com/sunny9577/proxy-scraper/master/generated/http_proxies.txt
+lines|socks5|https://raw.githubusercontent.com/casals-ar/proxy-list/main/socks5
+lines|http|https://raw.githubusercontent.com/casals-ar/proxy-list/main/http
+
+# == JSON APIS ==
+# DISABLED (404/removed endpoints 2026-12-15): checkerproxy archive, proxyscrape v2-json, openproxylist.xyz/raw
+# json|auto|https://checkerproxy.net/api/archive
+# json|auto|https://api.proxyscrape.com/v2/free-proxy-list/get?request=getproxies&format=json&country=all
+# lines|http|https://openproxylist.xyz/raw?protocol=http&format=text
+# lines|socks5|https://openproxylist.xyz/raw?protocol=socks5&format=text
+
+# == HTML TABLE SITES ==
+html|http|https://www.freeproxy.world/?type=http&anonymity=&country=&speed=&port=&page=1
+html|http|https://www.freeproxy.world/?type=http&anonymity=&country=&speed=&port=&page=2
+html|http|https://www.freeproxy.world/?type=socks5&anonymity=&country=&speed=&port=&page=1
+# DISABLED (403 bot-block / dead domain / SSL / 404): hidemy.name, xroxy, proxz, sockslist.net, premproxy, cybersyndrome
+# DISABLED (JS-rendered only, needs browser rendering e.g. scrapling): spys.one ports are JS-obfuscated; proxydb.net; proxyscrape.com page; openproxy.space (521)
+# html|http|https://hidemy.name/en/proxy-list/?type=h#list
+# html|socks5|https://hidemy.name/en/proxy-list/?type=5#list
+# html|http|https://www.xroxy.com/proxylist.php
+# html|http|https://www.proxz.com/proxy_list_high_anonymous_0
+# html|http|https://www.proxz.com/proxy_list_anonymous_us_0
+# html|socks5|https://sockslist.net/
+# html|http|https://premproxy.com/list/anonymous-proxy/01.htm
+# html|http|https://www.cybersyndrome.net/pla5.html
+# html|http|https://www.cybersyndrome.net/pla6.html
+# html|http|https://spys.one/en/http-proxy-list/
+# html|socks5|https://spys.one/en/socks-proxy-list/
+# html|auto|https://openproxylist.xyz/http
+# html|auto|https://openproxylist.xyz/socks5
+# html|http|https://proxyscrape.com/free-proxy-list
+# html|auto|https://proxydb.net/
+# html|auto|https://openproxy.space/http
+# html|auto|https://openproxy.space/socks
+html|socks5|https://socks-proxy.net/
+html|http|https://advanced.name/freeproxy
+html|http|https://www.my-proxy.com/free-proxy-list.html
+
+# == USER-SUBMITTED CLASSIC HTML SITES (2026-12-15) ==
+# already covered: free-proxy-list.net, sslproxies.org, geonode(API), proxyscrape(JS+API), hidemyna.me(403),
+#                  freeproxy.world, spys.one(JS), proxy-list.download(API), socks-proxy.net
+html|auto|https://www.freeproxylists.net/
+html|auto|http://free-proxy.cz/en/
+# html|http|https://www.proxynova.com/proxy-server-list/  # JS-rendered table (only echoes visitor IP in static HTML)
+html|auto|https://www.echolink.org/proxylist.jsp  # EchoLink VoIP proxies - special purpose, health-check will filter
+html|auto|https://proxypremium.top/
+html|http|https://www.iplocation.net/proxy-list
+html|auto|http://nntime.com/proxy-updated-list-01.htm
+html|auto|https://www.echolink.org/proxylist.jsp
+html|auto|https://hidemy.life/en/proxy-list-servers
+html|auto|https://smallseotools.com/free-proxy-list/

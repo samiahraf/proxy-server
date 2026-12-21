@@ -1,0 +1,386 @@
+# EXTRA sources (filtered, pruned to producing sources)
+# Format: kind|protocol|url
+lines|socks4|https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/socks4_proxies.txt
+lines|http|https://raw.githubusercontent.com/Argh94/Proxy-List/main/Hysteria2.txt
+lines|socks4|https://raw.githubusercontent.com/Argh94/Proxy-List/main/SOCKS4.txt
+lines|http|https://raw.githubusercontent.com/Argh94/Proxy-List/main/ShadowSocks.txt
+lines|http|https://raw.githubusercontent.com/Argh94/Proxy-List/main/Tuic.txt
+lines|http|https://raw.githubusercontent.com/Argh94/Proxy-List/main/WireGuard.txt
+lines|https|https://raw.githubusercontent.com/Argh94/ProxyProwler/main/proxy_output/HTTPS.txt
+lines|socks4|https://raw.githubusercontent.com/Argh94/ProxyProwler/main/proxy_output/SOCKS4.txt
+lines|socks5|https://raw.githubusercontent.com/Argh94/ProxyProwler/main/proxy_output/SOCKS5.txt
+lines|socks4|https://raw.githubusercontent.com/ErcinDedeoglu/proxies/main/proxies/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/socks4.txt
+lines|http|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/all.txt
+lines|http|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/http.txt
+# DISABLED (not web proxies - VPN/tunnel servers): free-proxy-db hysteria2.txt ss.txt vless.txt
+# lines|http|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/hysteria2.txt
+# lines|http|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/ss.txt
+# lines|http|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/vless.txt
+lines|http|https://raw.githubusercontent.com/MADEVAL/free-proxy-list/main/anonymous.txt
+lines|socks4|https://raw.githubusercontent.com/MADEVAL/free-proxy-list/main/socks4.txt
+lines|http|https://raw.githubusercontent.com/MADEVAL/free-proxy-list/main/transparent.txt
+lines|socks4|https://raw.githubusercontent.com/Mohammedcha/ProxRipper/main/full_proxies/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/MrMarble/proxy-list/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/MrMarble/proxy-list/main/socks5.txt
+lines|http|https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/http/data.txt
+lines|socks5|https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks5/data.txt
+lines|socks4|https://raw.githubusercontent.com/ProxyScraper/ProxyScraper/main/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt
+lines|http|https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/all.txt
+lines|http|https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/top-trusted.txt
+lines|socks4|https://raw.githubusercontent.com/TuanMinPay/live-proxy/master/socks4.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/all_anonymous.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/all_transparent.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_anonymous.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_elite.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_nossl.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_ssl.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_ssl_anonymous.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_ssl_elite.txt
+lines|http|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_transparent.txt
+lines|socks4|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks4_all.txt
+lines|socks5|https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks5_all.txt
+lines|socks4|https://raw.githubusercontent.com/Vann-Dev/proxy-list/main/proxies/socks4.txt
+lines|http|https://raw.githubusercontent.com/berkay-digital/Proxy-Scraper/main/proxies.txt
+lines|socks4|https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/dinoz0rg/proxy-list/main/checked_proxies/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/dinoz0rg/proxy-list/main/scraped_proxies/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/socks4_proxies.txt
+lines|http|https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/pmix_checked.txt
+lines|https|https://raw.githubusercontent.com/handeveloper1/DailyProxy---Auto-Update-List/main/Proxies-Ercin/https.txt
+lines|socks4|https://raw.githubusercontent.com/handeveloper1/DailyProxy---Auto-Update-List/main/Proxies-Ercin/socks4.txt
+lines|https|https://raw.githubusercontent.com/handeveloper1/DailyProxy---Auto-Update-List/main/Proxy-Zaeem20/https.txt
+lines|socks5|https://raw.githubusercontent.com/hookzof/socks5_list/master/proxy.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/AU.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/BR.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/CA.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/CN.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/CO.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/DE.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/ID.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/IN.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/JP.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/MX.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/SG.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/fast.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/live.txt
+lines|socks4|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/socks5.txt
+lines|https|https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/https.txt
+lines|socks4|https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks4.txt
+lines|http|https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/elite.txt
+lines|http|https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/http.txt
+lines|https|https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/https.txt
+lines|socks4|https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/socks5.txt
+lines|http|https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/stable.txt
+lines|socks4|https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/nguyenduytan/NDT-Proxy-Scraper/main/socks4.txt
+lines|https|https://raw.githubusercontent.com/noctiro/getproxy/main/file/https.txt
+lines|http|https://raw.githubusercontent.com/noctiro/getproxy/main/file/https_with_protocol.txt
+lines|socks4|https://raw.githubusercontent.com/noctiro/getproxy/main/file/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/noctiro/getproxy/main/file/socks4_with_protocol.txt
+lines|socks4|https://raw.githubusercontent.com/officialputuid/KangProxy/main/socks4/socks4.txt
+lines|http|https://raw.githubusercontent.com/officialputuid/KangProxy/main/xResults/RAW.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/1.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/10.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/11.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/12.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/13.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/14.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/15.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/16.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/17.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/18.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/19.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/2.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/20.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/21.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/22.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/23.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/24.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/25.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/26.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/27.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/28.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/29.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/3.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/30.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/31.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/32.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/4.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/5.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/6.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/7.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/8.txt
+lines|http|https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/9.txt
+lines|https|https://raw.githubusercontent.com/proxmint/free-proxy-list/main/proxies/https.txt
+lines|socks4|https://raw.githubusercontent.com/proxmint/free-proxy-list/main/proxies/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/proxy-free/free-proxy-list/main/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/socks5.txt
+lines|http|https://raw.githubusercontent.com/rix4uni/fresh-proxy-list/main/proxylist.txt
+lines|https|https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS.txt
+lines|http|https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt
+lines|socks4|https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4.txt
+lines|socks4|https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt
+lines|socks5|https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5.txt
+lines|socks5|https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt
+lines|http|https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/datacenter.txt
+lines|http|https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/http.txt
+lines|http|https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/mobile.txt
+lines|http|https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/residential.txt
+lines|socks4|https://raw.githubusercontent.com/stormsia/proxy-list/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt
+lines|http|https://raw.githubusercontent.com/stormsia/proxy-list/main/working_proxies.txt
+lines|socks4|https://raw.githubusercontent.com/trio666/proxy-checker/main/socks4.txt
+lines|https|https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/https.txt
+lines|http|https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/proxylist.txt
+lines|socks4|https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/socks4.txt
+lines|socks4|https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/socks4.txt
+lines|http|https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/tls.txt
+lines|socks4|https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/socks4.txt
+lines|http|https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt
+lines|https|https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt
+lines|socks4|https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt
+lines|auto|https://raw.githubusercontent.com/zloi-user/hideip.me/main/connect.txt
+lines|https|https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/https_proxies.txt
+lines|auto|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/all.txt
+lines|auto|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/auto.txt
+lines|http|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/http.txt
+lines|socks4|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/LoneKingCode/free-proxy-db/main/proxies/socks5.txt
+lines|auto|https://raw.githubusercontent.com/MADEVAL/free-proxy-list/main/ips.txt
+lines|https|https://raw.githubusercontent.com/handeveloper1/DailyProxy---Auto-Update-List/main/Proxy-Zaeem20/https.txt
+lines|auto|https://raw.githubusercontent.com/handeveloper1/DailyProxy---Auto-Update-List/main/Proxy-hendrikbgr/proxy_list.txt
+lines|https|https://raw.githubusercontent.com/proxy-free/free-proxy-list/main/https.txt
+lines|auto|https://raw.githubusercontent.com/yourworstnightmare1/proxy-list/main/unsorted_raw.txt
+
+# == TOPIC DISCOVERY (github.com/topics/proxy-list, verified fresh 2026-12-14) ==
+lines|auto|https://raw.githubusercontent.com/BlacKSnowDot0/Proxy-Pulse/main/all.txt
+lines|http|https://raw.githubusercontent.com/BlacKSnowDot0/Proxy-Pulse/main/http.txt
+lines|https|https://raw.githubusercontent.com/BlacKSnowDot0/Proxy-Pulse/main/https.txt
+lines|socks4|https://raw.githubusercontent.com/BlacKSnowDot0/Proxy-Pulse/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/BlacKSnowDot0/Proxy-Pulse/main/socks5.txt
+lines|auto|https://raw.githubusercontent.com/CB-X2-Jun/proxy-lists/main/proxy.txt
+lines|http|https://raw.githubusercontent.com/Ian-Lusule/Proxies/main/proxies/http.txt
+lines|socks4|https://raw.githubusercontent.com/Ian-Lusule/Proxies/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/Ian-Lusule/Proxies/main/proxies/socks5.txt
+lines|http|https://raw.githubusercontent.com/MuhammadUsamaMX/Free-Proxy-Hunter/main/proxies/http.txt
+lines|https|https://raw.githubusercontent.com/MuhammadUsamaMX/Free-Proxy-Hunter/main/proxies/https.txt
+lines|socks4|https://raw.githubusercontent.com/MuhammadUsamaMX/Free-Proxy-Hunter/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/MuhammadUsamaMX/Free-Proxy-Hunter/main/proxies/socks5.txt
+lines|auto|https://raw.githubusercontent.com/MuhammadUsamaMX/Free-Proxy-Hunter/main/proxies/all.txt
+# 404 (repo gone 2026-12-16) lines|auto|https://raw.githubusercontent.com/ProxcyDev/Proxies/main/all.txt
+# 404 (repo gone 2026-12-16) lines|http|https://raw.githubusercontent.com/ProxcyDev/Proxies/main/http.txt
+# 404 (repo gone 2026-12-16) lines|socks4|https://raw.githubusercontent.com/ProxcyDev/Proxies/main/socks4.txt
+# 404 (repo gone 2026-12-16) lines|socks5|https://raw.githubusercontent.com/ProxcyDev/Proxies/main/socks5.txt
+lines|socks4|https://raw.githubusercontent.com/RioMMO/ProxyFree/main/SOCKS4.txt
+lines|http|https://raw.githubusercontent.com/RioMMO/ProxyFree/main/HTTP.txt
+lines|http|https://raw.githubusercontent.com/SoraaaID/proxy-scraper/main/http.txt
+lines|socks4|https://raw.githubusercontent.com/SoraaaID/proxy-scraper/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/SoraaaID/proxy-scraper/main/socks5.txt
+lines|auto|https://raw.githubusercontent.com/Xnuvers007/free-proxy/main/proxy.txt
+lines|auto|https://raw.githubusercontent.com/battleace12-collab/free-proxy-sources/main/proxies.txt
+lines|auto|https://raw.githubusercontent.com/gproxynet/free-proxy-list/main/all.txt
+lines|http|https://raw.githubusercontent.com/gproxynet/free-proxy-list/main/http.txt
+lines|socks4|https://raw.githubusercontent.com/gproxynet/free-proxy-list/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/gproxynet/free-proxy-list/main/socks5.txt
+lines|http|https://raw.githubusercontent.com/kael-odin/awesome-free-proxy-list/main/proxies/http.txt
+lines|https|https://raw.githubusercontent.com/kael-odin/awesome-free-proxy-list/main/proxies/https.txt
+lines|socks4|https://raw.githubusercontent.com/kael-odin/awesome-free-proxy-list/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/kael-odin/awesome-free-proxy-list/main/proxies/socks5.txt
+lines|auto|https://raw.githubusercontent.com/kael-odin/awesome-free-proxy-list/main/proxies/all.txt
+
+# == RELATED-TOPIC DISCOVERY (proxy + proxies topics, verified fresh 2026-12-14) ==
+lines|auto|https://raw.githubusercontent.com/theriturajps/proxy-list/main/proxies.txt
+lines|auto|https://raw.githubusercontent.com/cmahmud/proxies/main/gold/all.txt
+lines|http|https://raw.githubusercontent.com/cmahmud/proxies/main/gold/http.txt
+lines|https|https://raw.githubusercontent.com/cmahmud/proxies/main/gold/https.txt
+lines|socks4|https://raw.githubusercontent.com/cmahmud/proxies/main/gold/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/cmahmud/proxies/main/gold/socks5.txt
+lines|auto|https://raw.githubusercontent.com/cmahmud/proxies/main/alive/all.txt
+lines|http|https://raw.githubusercontent.com/cmahmud/proxies/main/alive/http.txt
+lines|https|https://raw.githubusercontent.com/cmahmud/proxies/main/alive/https.txt
+lines|auto|https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/proxies.txt
+lines|http|https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/http.txt
+# 404 (repo gone 2026-12-16) lines|auto|https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/main/sub/proxies.txt
+
+# == TOPICS-2 DISCOVERY (socks5/socks4/http-proxy/proxy-server etc., fresh 2026-12-15) ==
+lines|auto|https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/all.txt
+lines|http|https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/http.txt
+lines|https|https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/https.txt
+lines|socks4|https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/socks5.txt
+lines|http|https://raw.githubusercontent.com/Firmfox/Proxify/main/proxy/http.txt
+lines|https|https://raw.githubusercontent.com/Firmfox/Proxify/main/proxy/https.txt
+lines|socks4|https://raw.githubusercontent.com/Firmfox/Proxify/main/proxy/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/Firmfox/Proxify/main/proxy/socks5.txt
+lines|http|https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/http.txt
+lines|socks4|https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks5.txt
+lines|auto|https://raw.githubusercontent.com/4q4r/Nord-Checker/main/proxies.txt
+lines|auto|https://raw.githubusercontent.com/Ch4120N/Ch4120N-Proxy-List/master/proxies/all.txt
+lines|http|https://raw.githubusercontent.com/Ch4120N/Ch4120N-Proxy-List/master/proxies/http.txt
+lines|socks4|https://raw.githubusercontent.com/Ch4120N/Ch4120N-Proxy-List/master/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/Ch4120N/Ch4120N-Proxy-List/master/proxies/socks5.txt
+lines|socks5|https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt
+
+
+# == SEARCH-3 DISCOVERY (github name/description search, fresh 2026-12-15) ==
+# 404 (repo gone 2026-12-16) lines|auto|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/all.txt
+# 404 (repo gone 2026-12-16) lines|http|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/http.txt
+# 404 (repo gone 2026-12-16) lines|https|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/https.txt
+# 404 (repo gone 2026-12-16) lines|socks4|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/socks4.txt
+# 404 (repo gone 2026-12-16) lines|socks5|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/socks5.txt
+# 404 (repo gone 2026-12-16) lines|auto|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/sorted/all.txt
+lines|http|https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/http.txt
+lines|https|https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/https.txt
+lines|socks4|https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/socks5.txt
+lines|auto|https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/unknown.txt
+lines|http|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/protocols/http.txt
+lines|https|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/protocols/https.txt
+lines|socks4|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/protocols/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/protocols/socks5.txt
+lines|http|https://raw.githubusercontent.com/Cheagjihvg/simple-proxylist/main/http.txt
+lines|socks4|https://raw.githubusercontent.com/Cheagjihvg/simple-proxylist/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/Cheagjihvg/simple-proxylist/main/socks5.txt
+lines|auto|https://raw.githubusercontent.com/7and1/free-proxy-list/main/proxies/all/data.txt
+lines|auto|https://raw.githubusercontent.com/meid1981101-ui/SOCKS5-OB2/main/all.txt
+lines|auto|https://raw.githubusercontent.com/amlakdot/Socks5/main/all_proxies.txt
+lines|auto|https://raw.githubusercontent.com/meid1981101-ui/SOCKS5-OB/main/all.txt
+lines|auto|https://raw.githubusercontent.com/meid1981101-ui/SOCKS5-3/main/all.txt
+lines|http|https://raw.githubusercontent.com/komutan234/Proxy-List-Free/main/proxies/http.txt
+lines|socks4|https://raw.githubusercontent.com/komutan234/Proxy-List-Free/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/komutan234/Proxy-List-Free/main/proxies/socks5.txt
+lines|http|https://raw.githubusercontent.com/hienhoceo-dpsmedia/nekobox-proxy-list/main/dist/debug/http-china-live.txt
+lines|http|https://raw.githubusercontent.com/hienhoceo-dpsmedia/nekobox-proxy-list/main/dist/debug/http-us.txt
+lines|https|https://raw.githubusercontent.com/hienhoceo-dpsmedia/nekobox-proxy-list/main/dist/debug/https-us.txt
+lines|socks4|https://raw.githubusercontent.com/hienhoceo-dpsmedia/nekobox-proxy-list/main/dist/debug/socks4-us.txt
+lines|socks5|https://raw.githubusercontent.com/hienhoceo-dpsmedia/nekobox-proxy-list/main/dist/debug/socks5-china-live.txt
+lines|socks5|https://raw.githubusercontent.com/hienhoceo-dpsmedia/nekobox-proxy-list/main/dist/debug/socks5-us.txt
+# 404 (repo gone 2026-12-16) lines|http|https://raw.githubusercontent.com/nffluaefoanr/PROXY-List/main/http.txt
+# 404 (repo gone 2026-12-16) lines|socks4|https://raw.githubusercontent.com/nffluaefoanr/PROXY-List/main/socks4.txt
+# 404 (repo gone 2026-12-16) lines|socks5|https://raw.githubusercontent.com/nffluaefoanr/PROXY-List/main/socks5.txt
+lines|auto|https://raw.githubusercontent.com/yuanjv/proxy-urls/main/alive_proxy_urls.txt
+lines|auto|https://raw.githubusercontent.com/yuanjv/proxy-urls/main/dupless_proxy_urls.txt
+lines|auto|https://raw.githubusercontent.com/yuanjv/proxy-urls/main/proxy_urls.txt
+lines|auto|https://raw.githubusercontent.com/notthinks/proxy-lists/main/alive.txt
+lines|auto|https://raw.githubusercontent.com/notthinks/proxy-lists/main/history/alive_20260816_160737.txt
+lines|auto|https://raw.githubusercontent.com/notthinks/proxy-lists/main/history/alive_20260816_162955.txt
+lines|auto|https://raw.githubusercontent.com/notthinks/proxy-lists/main/history/alive_20260816_165634.txt
+lines|auto|https://raw.githubusercontent.com/notthinks/proxy-lists/main/history/alive_20260816_175107.txt
+lines|auto|https://raw.githubusercontent.com/notthinks/proxy-lists/main/history/alive_20260816_190209.txt
+lines|auto|https://raw.githubusercontent.com/meid1981101-ui/SOCKS5/main/all.txt
+lines|http|https://raw.githubusercontent.com/HB47x/proxy-list/main/worldwide_http.txt
+lines|socks4|https://raw.githubusercontent.com/HB47x/proxy-list/main/worldwide_socks4.txt
+lines|socks5|https://raw.githubusercontent.com/HB47x/proxy-list/main/worldwide_socks5.txt
+lines|auto|https://raw.githubusercontent.com/snove999/emby-proxy-list/main/all.txt
+lines|auto|https://raw.githubusercontent.com/snove999/emby-proxy-list/main/output/all.txt
+# 404 (repo gone 2026-12-16) lines|http|https://raw.githubusercontent.com/mmpx12/proxy-list/main/http.txt
+# 404 (repo gone 2026-12-16) lines|https|https://raw.githubusercontent.com/mmpx12/proxy-list/main/https.txt
+# 404 (repo gone 2026-12-16) lines|auto|https://raw.githubusercontent.com/mmpx12/proxy-list/main/proxies.txt
+# 404 (repo gone 2026-12-16) lines|socks4|https://raw.githubusercontent.com/mmpx12/proxy-list/main/socks4.txt
+# 404 (repo gone 2026-12-16) lines|socks5|https://raw.githubusercontent.com/mmpx12/proxy-list/main/socks5.txt
+lines|http|https://raw.githubusercontent.com/bond2bill/free-proxies/main/http.txt
+lines|https|https://raw.githubusercontent.com/bond2bill/free-proxies/main/https.txt
+lines|auto|https://raw.githubusercontent.com/bond2bill/free-proxies/main/proxies.txt
+lines|socks4|https://raw.githubusercontent.com/bond2bill/free-proxies/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/bond2bill/free-proxies/main/socks5.txt
+# 404 (repo gone 2026-12-16) lines|auto|https://raw.githubusercontent.com/Pxys-io/DailyProxyList/main/working_proxies.txt
+lines|http|https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/http.txt
+lines|https|https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/https.txt
+lines|socks4|https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks5.txt
+lines|http|https://raw.githubusercontent.com/Access-At/proxy-list/main/http.txt
+lines|auto|https://raw.githubusercontent.com/Access-At/proxy-list/main/proxies.txt
+lines|socks4|https://raw.githubusercontent.com/Access-At/proxy-list/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/Access-At/proxy-list/main/socks5.txt
+lines|http|https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/http.txt
+lines|https|https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/https.txt
+lines|socks4|https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/socks5.txt
+lines|auto|https://raw.githubusercontent.com/6yyn/free-proxy-list/main/google_proxies.txt
+lines|http|https://raw.githubusercontent.com/6yyn/free-proxy-list/main/http.txt
+lines|https|https://raw.githubusercontent.com/6yyn/free-proxy-list/main/https.txt
+lines|auto|https://raw.githubusercontent.com/6yyn/free-proxy-list/main/instagram_proxies.txt
+lines|auto|https://raw.githubusercontent.com/6yyn/free-proxy-list/main/proxies.txt
+lines|http|https://raw.githubusercontent.com/Ciara-12/PROXY-free/main/http.txt
+lines|socks4|https://raw.githubusercontent.com/Ciara-12/PROXY-free/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/Ciara-12/PROXY-free/main/socks5.txt
+lines|auto|https://raw.githubusercontent.com/BrenoFariasdaSilva/Proxy-List-Generator/main/Proxies_List/free_proxy_list_proxies.txt
+lines|auto|https://raw.githubusercontent.com/BrenoFariasdaSilva/Proxy-List-Generator/main/Proxies_List/socks_proxy_proxies.txt
+lines|auto|https://raw.githubusercontent.com/BrenoFariasdaSilva/Proxy-List-Generator/main/Proxies_List/spys_me_proxies.txt
+lines|auto|https://raw.githubusercontent.com/BrenoFariasdaSilva/Proxy-List-Generator/main/Proxies_List/ssl_proxies_proxies.txt
+lines|auto|https://raw.githubusercontent.com/BrenoFariasdaSilva/Proxy-List-Generator/main/Proxies_List/us_proxy_proxies.txt
+lines|auto|https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_all.txt
+lines|http|https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_http.txt
+lines|socks4|https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_socks4.txt
+lines|socks5|https://raw.githubusercontent.com/INVI434/ProxyListAutomated/main/Output/megabasterd_socks5.txt
+lines|http|https://raw.githubusercontent.com/n1kopoll/mihomo-parser/main/happ-xhttp-cascade_clean.txt
+lines|http|https://raw.githubusercontent.com/n1kopoll/mihomo-parser/main/happ_xhttp_clean.txt
+lines|http|https://raw.githubusercontent.com/n1kopoll/mihomo-parser/main/happ_xhttp_ru_clean.txt
+lines|auto|https://raw.githubusercontent.com/meid1981101-ui/SOCKS5-2/main/all.txt
+lines|auto|https://raw.githubusercontent.com/ImNiYeYe/proxy-node-list/main/all.txt
+lines|auto|https://raw.githubusercontent.com/ImNiYeYe/proxy-node-list/main/socks.txt
+lines|http|https://raw.githubusercontent.com/NikolaiT/free-proxy-list/main/proxies/http_working.txt
+lines|https|https://raw.githubusercontent.com/NikolaiT/free-proxy-list/main/proxies/https_working.txt
+lines|socks4|https://raw.githubusercontent.com/NikolaiT/free-proxy-list/main/proxies/socks4_working.txt
+lines|socks5|https://raw.githubusercontent.com/NikolaiT/free-proxy-list/main/proxies/socks5_working.txt
+lines|auto|https://raw.githubusercontent.com/meid1101981-boop/SOCKS5/main/all.txt
+lines|auto|https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/all/configs.txt
+lines|http|https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/transports/xhttp_reality.txt
+lines|http|https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/transports/xhttp_tls.txt
+lines|auto|https://raw.githubusercontent.com/andigwandi/free-proxy-servers/main/proxy_list.txt
+lines|auto|https://raw.githubusercontent.com/CB-X2-Jun/cf-proxyip-lists/main/proxyip.txt
+lines|http|https://raw.githubusercontent.com/Vadim287/free-proxy/main/proxies/http.txt
+lines|socks4|https://raw.githubusercontent.com/Vadim287/free-proxy/main/proxies/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/Vadim287/free-proxy/main/proxies/socks5.txt
+lines|auto|https://raw.githubusercontent.com/Vadim287/free-proxy/main/world/Afghanistan/proxies.txt
+lines|auto|https://raw.githubusercontent.com/Vadim287/free-proxy/main/world/Albania/proxies.txt
+lines|auto|https://raw.githubusercontent.com/Vadim287/free-proxy/main/world/Algeria/proxies.txt
+lines|auto|https://raw.githubusercontent.com/anutmagang/Free-HighQuality-Proxy-Socks/main/results/all.txt
+lines|http|https://raw.githubusercontent.com/anutmagang/Free-HighQuality-Proxy-Socks/main/results/http.txt
+lines|http|https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/protocols/http.txt
+lines|socks5|https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/protocols/socks5.txt
+lines|auto|https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/proxies.txt
+lines|http|https://raw.githubusercontent.com/krokmazagaga/http-proxy-list/main/http.txt
+lines|https|https://raw.githubusercontent.com/claude89757/free_https_proxies/main/https_proxies.txt
+lines|https|https://raw.githubusercontent.com/claude89757/free_https_proxies/main/isz_https_proxies.txt
+lines|auto|https://raw.githubusercontent.com/webunblocker/free-proxy-list/main/proxies/all/data.txt
+lines|socks5|https://raw.githubusercontent.com/koo14/proxy-list/main/proxies/CN-SOCKS5.txt
+lines|socks5|https://raw.githubusercontent.com/koo14/proxy-list/main/proxies/HK-SOCKS5.txt
+lines|socks5|https://raw.githubusercontent.com/koo14/proxy-list/main/proxies/JP-SOCKS5.txt
+lines|socks5|https://raw.githubusercontent.com/koo14/proxy-list/main/proxies/SG-SOCKS5.txt
+lines|socks5|https://raw.githubusercontent.com/koo14/proxy-list/main/proxies/US-SOCKS5.txt
+lines|http|https://raw.githubusercontent.com/iddono13/proxy-list/main/http.txt
+lines|auto|https://raw.githubusercontent.com/iddono13/proxy-list/main/proxies.txt
+lines|socks5|https://raw.githubusercontent.com/KeNNy09527/Socks5_list/main/socks5.txt
+lines|socks5|https://raw.githubusercontent.com/KeNNy09527/Socks5_list/main/socks5_jd.txt
+lines|socks5|https://raw.githubusercontent.com/Wanted000/Socks5-Proxies/main/socks5.txt
+lines|auto|https://raw.githubusercontent.com/Jamshed-Dev/public-proxy-list/main/proxies/ALL.txt
+lines|auto|https://raw.githubusercontent.com/Jamshed-Dev/public-proxy-list/main/proxies/BD.txt
+lines|auto|https://raw.githubusercontent.com/Jamshed-Dev/public-proxy-list/main/proxies/BR.txt
+lines|auto|https://raw.githubusercontent.com/Jamshed-Dev/public-proxy-list/main/proxies/CN.txt
+lines|auto|https://raw.githubusercontent.com/Jamshed-Dev/public-proxy-list/main/proxies/DE.txt
+lines|auto|https://raw.githubusercontent.com/Jamshed-Dev/public-proxy-list/main/proxies/EE.txt
+lines|auto|https://raw.githubusercontent.com/ShipHappensBro/Proxy-list/main/proxies.txt
+lines|socks4|https://raw.githubusercontent.com/ShipHappensBro/Proxy-list/main/socks4.txt
+lines|socks5|https://raw.githubusercontent.com/ShipHappensBro/Proxy-list/main/socks5.txt
+
+
+# == NEW US-DIRECT FILES (from topic-discovered repos) ==
+lines|http|https://raw.githubusercontent.com/SoliSpirit/proxy-list/master/Countries/http/United_States.txt
+lines|http|https://raw.githubusercontent.com/SoliSpirit/proxy-list/master/Countries/https/United_States.txt
+lines|socks4|https://raw.githubusercontent.com/SoliSpirit/proxy-list/master/Countries/socks4/United_States.txt
+lines|socks5|https://raw.githubusercontent.com/SoliSpirit/proxy-list/master/Countries/socks5/United_States.txt
+# MOVED TO sources_mix.txt (loose country tag - 762k entries vs ~11k for whole repo protocols, folder likely contains worldwide data)
+# lines|auto|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/countries/US/all.txt
+# lines|http|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/countries/US/http.txt
+# lines|https|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/countries/US/https.txt
+# lines|socks4|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/countries/US/socks4.txt
+# lines|socks5|https://raw.githubusercontent.com/TernuxPJ/ProxyPulse/main/results/countries/US/socks5.txt
+lines|http|https://raw.githubusercontent.com/kael-odin/awesome-free-proxy-list/main/proxies/by-country/US.txt
+json|auto|https://raw.githubusercontent.com/7and1/free-proxy-list/main/proxies/countries/US/data.json

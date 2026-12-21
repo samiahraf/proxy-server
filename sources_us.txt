@@ -1,0 +1,62 @@
+# US proxy sources
+# Format: kind|protocol|url
+#   kind     = lines | json | geonode | html
+#   protocol = http | socks5 | auto (auto = detect from data)
+# 51 US-tagged source URLs.
+
+# == GITHUB COUNTRY FILES (plain text) ==
+lines|http|https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/countries/US/data.txt
+lines|http|https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/US.txt
+lines|http|https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/countries/US.txt
+lines|http|https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/us.txt
+lines|http|https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/US.txt
+lines|http|https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/ProxyList/Countries/http/United_States.txt
+lines|http|https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/ProxyList/Countries/https/United_States.txt
+lines|http|https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/by-country/US.txt
+lines|http|https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/US/proxies.txt
+lines|http|https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/country/US/http_US_checked.txt
+lines|http|https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/country/US/phttp_US_checked.txt
+lines|http|https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/us/data.txt
+lines|http|https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/us/http/data.txt
+lines|socks5|https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/us/socks5/data.txt
+lines|http|https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/us/data.txt
+lines|http|https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/US/http.txt
+lines|http|https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/US/https.txt
+lines|socks5|https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/US/socks5.txt
+lines|http|https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/country/United%20States/ALL.txt
+lines|http|https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/country/United%20States/http.txt
+lines|http|https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/country/United%20States/https.txt
+lines|http|https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/us/http.txt
+lines|http|https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/us/https.txt
+lines|socks5|https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/us/socks5.txt
+lines|http|https://raw.githubusercontent.com/trio666/proxy-checker/main/country/US/all.txt
+lines|http|https://raw.githubusercontent.com/mrgusux/automatic-proxy/main/outputs/by_country/US.txt
+lines|http|https://raw.githubusercontent.com/Dahono-com/free-proxy-list/main/countries/US.txt
+lines|http|https://raw.githubusercontent.com/litportnet/free-proxy-list/main/proxies/countries/us/all.txt
+lines|socks5|https://raw.githubusercontent.com/litportnet/free-proxy-list/main/proxies/countries/us/socks5.txt
+lines|http|https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/countries/us.txt
+
+# == LIVE APIs ==
+lines|http|https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=protocolipport&format=text&country=us
+lines|socks5|https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=protocolipport&format=text&country=us&protocol=socks5
+lines|http|https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=us
+lines|socks5|https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks5&timeout=10000&country=us
+lines|http|https://solproxy.net/free-proxy-list/api.txt?country=US
+lines|http|https://solproxy.net/free-proxy-list/api.txt?country=US&type=residential
+lines|http|https://solproxy.net/free-proxy-list/api.txt?country=US&type=datacenter
+lines|http|http://pubproxy.com/api/proxy?limit=20&format=txt&http=true&country=US&type=http
+json|socks5|https://hproxy.com/api/proxy-list?format=json&protocol=socks5&country=us
+geonode|auto|https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&filters=countryCode=US&protocols=socks5%2Chttp
+geonode|auto|https://proxylist.geonode.com/api/proxy-list?limit=500&page=2&filters=countryCode=US&protocols=socks5%2Chttp
+geonode|auto|https://proxylist.geonode.com/api/proxy-list?limit=500&page=3&filters=countryCode=US&protocols=socks5%2Chttp
+geonode|auto|https://proxylist.geonode.com/api/proxy-list?limit=500&page=4&filters=countryCode=US&protocols=socks5%2Chttp
+geonode|auto|https://proxylist.geonode.com/api/proxy-list?limit=500&page=5&filters=countryCode=US&protocols=socks5%2Chttp
+geonode|auto|https://proxylist.geonode.com/api/proxy-list?limit=500&page=6&filters=countryCode=US&protocols=socks5%2Chttp
+
+# == HTML TABLE SITES ==
+html|auto|https://free-proxy-list.net/
+html|auto|https://sslproxies.org/
+html|auto|https://us-proxy.org/
+html|auto|https://proxy-free.com/free-proxy-list/united-states/?page=1
+html|auto|https://proxy-free.com/free-proxy-list/united-states/?page=2
+html|auto|https://proxy-free.com/free-proxy-list/united-states/?page=3
