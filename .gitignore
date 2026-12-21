@@ -1,0 +1,48 @@
+# credentials / secrets
+*.token
+*.tokens
+.ghtoken
+.ghtokens
+*_key.txt
+_api_key.txt
+
+# raw download cache (rebuilds on first run)
+data/raw/
+
+# extracted intermediate files
+data/extracted/
+
+# temp/scratch files
+data/_grab*.txt
+data/_check.txt
+data/_verify*.txt
+
+# action logs
+data/action_logs/
+
+# SQLite temp files
+data/proxydb.sqlite-shm
+data/proxydb.sqlite-wal
+data/proxydb_sample.sqlite-shm
+data/proxydb_sample.sqlite-wal
+data/proxydb_live.sqlite-shm
+data/proxydb_live.sqlite-wal
+
+# very large JSON dumps (regenerate with pipeline.py)
+data/proxies_all.json
+data/proxies_extra.json
+data/proxies_mix.json
+data/proxies_demo_confident_http.json
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# console frontend (React/Vite build)
+console/node_modules/
+console/dist/
+
+# os
+.DS_Store
+Thumbs.db
